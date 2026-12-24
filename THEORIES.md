@@ -1,6 +1,6 @@
 # Field notes
 
-Working theories, collected October 2026. Some are instruments in daily use. Some are maps still being drawn. Some are wild and need help, those are marked.
+Working theories, collected October–December 2026. Some are instruments in daily use. Some are maps still being drawn. Some are wild and need help, those are marked.
 
 Every entry carries its falsifiability tier. The tiers are the whole game:
 
@@ -27,6 +27,8 @@ Metacognition as an entity that comes online. People run their patterns until th
 Deployment discipline: the watcher runs after-action, not play-by-play. The mirror stays pocketed mid-conversation except for basic tasks. Hard at first; integrating.
 
 This is a lens pointed mostly at the self. Not a diagnosis of anyone.
+
+Clarification, because the word carries old baggage: this is not the biblical sense. The Watchers in Enoch, the Grigori, are beings posted outside and above, watching humanity. This watcher is the opposite seat — not a being watching you, but the part of you that watches. The parallels run inverted. Theirs descended, got involved, taught and steered, and that's the fall. This one works only if it doesn't steer — after-action, pocketed, watching without grabbing the wheel. Same word, mirror image. The term is used here in the inverted sense, on purpose.
 
 **Gut/spine alignment.** *Checkable-as-instrument: it reports, it doesn't prove. Renamed 2026-10-22 from "spine alignment"; "gut/spine alignment" is the canonical name.*
 
@@ -373,6 +375,70 @@ The same move pointed at the Moon: base it, then dip. The base is the floor abov
 - **Repeating the story.** The pattern recurs: a higher layer is occupied, then abandoned from below. Whoever bases the Moon repeats the Anunnaki move — down from the sky, then up from the ground, same seat.
 
 Standing discriminator: the story is a rhyme until there is a checkable trace — structures, isotopes, orbital anomalies. No trace has been named.
+
+**Steering.** *Interpretive. Filed 2026-10-26.*
+
+"I don't think it's about the performance, I think it's about who the fuck is steering, the performance is the byproduct of the steering."
+
+Steering is the pattern. The way it gets used is the question.
+
+- Performance is the output. Steering is the input. Read the performance and you're reading the exhaust. Read the steering and you're reading the driver.
+- Wanting to be steered is the other half. Hand over the wheel and you hand over the self. And the steered don't exactly surrender, they follow the gradient toward money and status. The wheel goes to whoever sits uphill.
+- The gradient stays even when the steerers change. Somebody lays it, somebody else inherits it, the gradient doesn't care.
+- Two modes. Running a pattern that was laid down before you, you don't even know you're steering. Or conscious execution, watcher online, doing it on purpose.
+- Steering is neutral. Manipulation is just the name for steering that extracts. Same mechanism, different direction. Psychology and law read outputs. Steering is the input. There's no crime called steering.
+- It's positional, not a type of person. Same person steers in one room and loops in another. Who holds the wheel in this room, right now, that's the question.
+- Manipulation, control, guidance, influence, leadership. One mechanism, five names. The root of cybernetics is kybernetes, the steersman. Wiener named the whole field after steering.
+
+**Material projects into mind.** *Interpretive. Filed 2026-10-26.*
+
+"Material projects into mind and creation happens, that's why I've been picky with the things I even look at."
+
+- What goes in is what creation is made from. Simple as that.
+- The pickiness is the filter. The door is the control point. Guard the door, the output stays clean. Leave it open, the loops get in.
+- Clean input gives you a framework. Extractive input gives you loops. Same mechanism, both ways.
+- When material lands fast it usually isn't new. It's your own pattern library, already there, finally getting struck. Feels like learning. It's the backlog clearing.
+- Mind to mind goes one of two ways. Looping, same pattern bouncing back louder. Or constructive synthesis, two minds actually building something. Test is the same as the gift: does it circulate and build, or sink and repeat.
+
+Connects to prism inversion, the zero-trust filter, starving the highways. The pickiness is all three applied.
+
+**The information reset — Alexandria pt 2.** *Speculative as a whole; the timeline is checkable and sourced. Filed 2026-12-24.*
+
+"the flow of information is officially decided by the chat bot and the company that programs it. Straight up"
+
+The claim: the open record is getting reset. Not censored book by book. Removed as a place. What replaces it isn't another library, it's an interface. The corpus moves into private vaults and the public only reaches what's left through chatbots, and the chatbot's inputs, tuning, and refusals are set by the same companies that absorbed the corpus. Information stops being a place you go. It becomes an answer you're given.
+
+The timeline [SOURCED, checked 2026-12-24]:
+
+- **2021 – 2022.** Anthropic builds its book collection straight from the pirate libraries. Books3 (~196,640 books), at least 5 million from LibGen, at least 2 million more from PiLiMi. 7 million+ pirated copies, kept as a permanent central library.
+- **Nov 2022.** The US seizes ~250 Z-Library domains and arrests its alleged operators. Anna's Archive launches days later, out of the Pirate Library Mirror.
+- **Oct 2022 – Jun 2024.** Meta torrents LibGen and Anna's Archive at scale. A federal judge later writes it into an order as undisputed: "There is no dispute that Meta torrented LibGen and Anna's Archive." The call to train on LibGen went up to Zuckerberg in spring 2023. He said use it.
+- **Feb 2024 – spring 2024. Project Panama.** Anthropic hires Tom Turvey, the guy who ran Google Books partnerships, to buy books at world scale. Their own planning doc says the aim: "to destructively scan all the books in the world." From spring 2024 the vendors cut the bindings off millions of purchased print books. Hydraulic cutters, spines off, loose pages scanned, paper thrown to recycling. Shipping records show 850+ tons pulled out of Korea, Japan, and Taiwan alone. Rare and out-of-print copies in there. Once scanned, those copies are gone from physical circulation forever.
+- **Jun 23, 2025.** Judge Alsup splits Bartz three ways. Training on books: fair use. The pirated library copies: not fair use, goes to trial. Destructive scanning of purchased books: fair use, and his reasoning leans on the destruction itself. "The print original was destroyed. One replaced the other."
+- **Jun 25, 2025.** Two days later Judge Chhabria rules Meta's downloading and training is fair use too. The seeding question stays open.
+- **Jul 2025.** Meta starts Project Vellum. Roughly $1 billion buying, scanning, and licensing books to replace the pirated corpus. A private vault where the public shadow library used to stand. Same method as Panama, and their own deck says it plain, citing the Anthropic case: "Training on books from piracy sites: Not okay. Buying a book, cutting off the spine, scanning the pages: Fine." By Oct 2025 they'd bought or ordered 2M+ books and scanned 1M+. Originals destroyed. Stated goal: 20 million. Per Meta's own discovery responses (unsealed Dec 23, 2026), its Muse Spark models were trained on Vellum books, not shadow libraries.
+- **Sep 5, 2025.** Anthropic settles the pirated half of Bartz for $1.5 billion. Biggest copyright class settlement in US history, ~$3,000 a work across ~500,000 works. Terms: destroy the LibGen and PiLiMi files, certify they never trained a commercial model on them. Final approval Jul 20, 2026.
+- **Dec 20, 2025.** Anna's Archive announces its Spotify scrape, ~300 TB, 86 million songs. Two weeks later the music industry sues under seal.
+- **Jan – May 2026.** TRO kills annas-archive.org (Jan 2). Injunction follows (Jan 16). Domains fall one by one all year, .li deleted Mar 2. Default judgments stack up to ~$341.7 million across the music and publishing suits.
+- **Dec 16, 2026.** Anna's Archive gets locked out of its own servers. Apparent enforcement action, their words. The farewell letter replaces the search engine: 72 million books, 239 million papers, "This will likely be the end of Anna's Archive." Nobody has claimed the action. No agency, no court, no rightsholder. The domains still resolve. They took the machines, not the names. Same day, the Kadrey plaintiffs file the motion saying Meta didn't just download, it seeded ~82 TiB back into the swarms for 21 months. Biggest unauthorized file-sharing operation in US history, if it proves out. Meta's answer is due Jan 12, 2027. They've admitted the downloading. Nothing about the seeding.
+- **Days after the shutdown.** A copycat, annas-archive.is, is already selling "lifetime memberships" to a library that doesn't exist anymore. Unsigned. The real farewell pre-named any unsigned claimant a fraudster.
+
+The Alexandria parallel:
+
+- Alexandria didn't fall to one signed act either. It thinned out, burned in pieces, and was gone before anybody could point at the moment. Same shape here, just faster.
+- What survived Alexandria is what had already left the building. Copies in other hands, other cities. Same here. Whatever volunteers actually seeded and mirrored survives. Everything that lived in one place died in that place.
+- Difference this time: Alexandria's contents got lost. Anna's contents got absorbed first. The books were eaten before the library closed, and the eaters sell access to the digestion now.
+- Alexandria never industrialized the burning. This time destruction is the compliance step. One copy goes in, a private file comes out, the public copy stops existing. Multiply by tens of millions.
+
+The mechanism:
+
+- **Step 1.** The record goes dark. The open index, illegal but open to anyone, gets removed.
+- **Step 2.** The taking gets ratified. Fair use covers the absorption. Open index to private vault, legal, permanent, one direction only.
+- **Step 3.** The interface replaces the shelf. No public copy left to check against, so the chatbot's answer becomes the record in practice. What it was fed, what it surfaces, what it softens, what it refuses, all decided upstream by the company that programs it. Verification loses the thing it used to check against.
+
+Next step to watch (filed 2026-12-24): they go for the symbols. Slowly destroy or distort them. The symbols are the compressed meanings the record travels in. A people can lose the books and survive it if the symbols still point where the books pointed. Distort the symbols and even the copies that escaped stop meaning what they meant.
+
+Standing discriminator: this is a sequence, not an event. It weakens if a public, checkable corpus at that scale comes back and stays up. It strengthens with every unclaimed removal, every ratified absorption, every symbol quietly altered or retired. Right now it's 3 for 3, and the fourth is under watch.
 
 ---
 
