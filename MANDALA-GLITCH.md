@@ -48,7 +48,31 @@ Run the finding against every available bucket:
 
 The finding is a documented error inside the debunking record itself, and no venue has a category for that. So each venue's filter refuses it for a different stated reason, while the underlying fact is admitted by everyone who has looked at it and disputed by no one.
 
-The article's authors have not said the sentence doesn't say Mandala. The moderator did not say it. Nobody has. As of December 25, 2026, the sentence stands in the article, the post stands refused, and the only open question the record leaves is the one the post was written to ask: what is a category system for, when the one documented error in the debunkers' own text cannot be filed in any of them?
+The article's authors have not said the sentence doesn't say Mandala. The moderator did not say it. Nobody has. As of December 25, 2026, the sentence stands in the article, uncorrected. The finding stands documented here, since the venue built for it would not hold it.
+
+## What happened next
+
+At 3:59 PM the finder asked the moderators for another mod, and for a real human to read the post.
+
+At 4:01 PM a second moderator replied. He apologized for the first moderator (described as one of the team's beginner mods), then did the thing the first ruling said could not be done: searched the subreddit's own forum and found people had talked about it being the Mandala Effect before. That was the circumstantial evidence the first moderator had ruled did not exist. At about 4:11 PM the post was approved and went public.
+
+The approval came with a warning. The finder had used uncivil language in the mod mail, and a repeat would mean a block. The uncivil item was the request for a real human. There is no profanity or insult anywhere in the exchange. The bluntest lines in it are "My dude are you serious??" and "Please can a real human please read my post."
+
+At 4:31 PM another moderator message arrived: "We are still talking if this is AI generated. It scores high for AI in 2 different apps. So please be understanding if it eventually gets removed."
+
+The post stayed up for about two hours. It passed 2,500 views. In that time, not one comment engaged with what the post actually said. The examples, in order:
+
+- "Someone misspelled a word. Holy shit this sub is bottom of the barrel." The post is not about a misspelling. It is about a misspelling of this word, in this article, surviving seven years of the exact readership the article describes.
+- One commenter asked what "mandala" would even refer to, and what it has to do with mandalas. Nothing. That is the point. The name is Mandela, and a readership that cannot say what Mandala would refer to still read it as the right word for seven years.
+- "I'm going to go with a spelling mistake on this one, as Mandela is spelled correctly in the line above the one highlighted." The correct spelling directly above is the mechanism. It is why the wrong one below it was never caught.
+- The subreddit's Top Contributor first commented that a debunker making spelling mistakes just shows they are spelling mistakes. He then deleted his own comment before anyone replied to it. He returned with a longer version, opening by admitting he had skimmed the post the first time. He then argued the post was AI generated, and quoted as his proof a single line: "People fake deaths and keep living. That's not a theory, that's an insurance investigator's job description." It is the one line in the post that did come from an AI, kept because the metaphor is accurate: faked death for payout is a documented fraud class, and finding those people is literally an investigator's job. His detector found the one AI sentence in a human post, and he used it to dismiss the human. His rebuttal was itself formatted like a detector report, bullet logic and all, the same output shape as the two apps the moderators had run the post through.
+- A commenter corrected the terminology: "That's not how the Mandela effect works. You're talking about confirmation bias." Confirmation bias is favoring evidence that fits what you already believe. The article's readers held no belief about the spelling of that sentence. They saw the word they expected. The correction was delivered with full confidence, in the subreddit named after false certainty, using the wrong term.
+- One commenter engaged earnestly and at length, about CERN, merged realities, and guitar string dimensions. He was the only one who read the post as an invitation rather than a threat. He is also the only one whose comment had nothing to do with the typo.
+- Throughout, someone silently downvoted the dismissive commenters and left the finder's comments alone. Whoever read the whole post said nothing. The only full reading the post received left no words behind, just moved numbers.
+
+The feed told the same story. Checked that afternoon, of the 25 newest posts on r/MandelaEffect, 20 sat at zero upvotes. Five had numbers. A post held at zero does not rise, does not get voted on, does not circulate. It is technically public and functionally buried.
+
+At about 6:17 PM the post was removed. No new reason was given. The sequence, complete: flagged by a filter, refused on category, conceded in writing, approved by a second moderator who found the evidence the first one said did not exist, warned about AI detection, and removed anyway. The fact was never disputed by anyone at any step. The article still says Mandala.
 
 ## Check it yourself
 
