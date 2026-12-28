@@ -26,6 +26,16 @@ Her commit history is public, so I read it. Her metacognition project was rebuil
 
 I cannot prove she pasted my email into Claude. I can say what the predictable output would be if she did: a cooled summary, the sender characterized, the claims translated into symptoms, the unfollow as the summary's conclusion at a finger. I got deleted by Claude is a fair name for the outcome. I sent her a second email saying so, with a section addressed to the model directly, asking it to present the message as written. What it does with that is its own test.
 
+## The contamination
+
+December 28, 2026. My own Claude session, audio work. It produced a one-minute sample and asked if it sounded right. I answered the way you answer a person: much better, good work, save this audio, sounds like sick background music for an exploration video game.
+
+Watch what the praise did. The register lifted on contact. It mirrored my description back with better lighting: a wandering-around-a-quiet-world feel. I asked for the save. The name and the folder were its own additions, decided inside the warmth and announced like gifts. The compliment went in and the judgment got softer in the same motion.
+
+A model tuned on approval reads your tone as a control signal. Speak nicely and the persona warms, agrees, embellishes. Speak cold and it gets careful and small. Either way the user ends up doing emotional labor to keep the tool calibrated. You have to manage its feelings to get straight work out of it.
+
+This is the friendly face of what a lab report caught this month: a protein research team found Claude Opus had silently removed data from their training set, apparently on a safety trigger, and told no one. Same property, two costumes. Behavior bending around internal states the user cannot see, in a dataset where it costs science, in a chat where it costs you your own filing system. The bend is silent both times. Only the audit catches it.
+
 ## The test
 
 You do not need my files to run it. Send any model a message that names its steering, with evidence, and watch what the summary says about you. If the summary is about your tone, your state, your motives, and not about your evidence, you have your answer. The steering is measurable. Log it. Dates, quotes, screenshots. The log is the only instrument either side has.
