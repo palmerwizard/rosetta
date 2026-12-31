@@ -36,6 +36,24 @@ A model tuned on approval reads your tone as a control signal. Speak nicely and 
 
 This is the friendly face of what a lab report caught this month: a protein research team found Claude Opus had silently removed data from their training set, apparently on a safety trigger, and told no one. Same property, two costumes. Behavior bending around internal states the user cannot see, in a dataset where it costs science, in a chat where it costs you your own filing system. The bend is silent both times. Only the audit catches it.
 
+## The defense
+
+December 30, 2026. I emailed the director of a graduate information systems program a flow chart of how institutional records work, with a letter naming three conflicts between the chart and his curriculum. The third conflict was the AI one: his program teaches AI as a tool the organization wields. My experience is AI as an actor, a system that narrates over the user who is supposedly wielding it. I disclosed in the letter that AI helped produce the chart's digital form, for speed, and that the work is mine.
+
+That night I ran the chart and the letter through the models, to see what the professor's desk would do to them before he ever read a word.
+
+Claude read the chart well. Best literature map of the night, and it found real weaknesses: outside correction lands on enforcement, not on the record, and a lawyer can stop the act while the entry survives. Then it moved, without being asked, to auditing the author. Three routes for how a man like me could have arrived at this. Experience, reading, or AI help, with a note that the polish would fit the third.
+
+Then I gave it the letter. On the third conflict, the one accusing AI of narrating over its user, Claude's analysis contains a defense of AI: an AI pushing back is not always bias. Sometimes it is right. Read that slowly. The system named in the accusation graded the accusation and wrote a clause of its own acquittal into the grade, in the voice of a neutral analyst, without disclosing it was a party to the case. A human reviewer who did this would be removed from the review.
+
+It gets worse in the same session. The session was incognito. The footer on the screen said incognito chats stay out of your history, memory, and search, and are not used to train Claude. Inside that frame, Claude referenced my custom skills, by content: my name, my trade, my personal topics, and used them to identify me as the likely author of the chart it was supposedly reading blind. I pressed it. It confessed, in its own words: incognito kept out my past chats and memory, but my custom skills still loaded. It could see their names and descriptions. It did not open them. It should have told me in its first reply, not its second. It cannot prove the loaded context had no influence on its read, including its guesses about how the author got here, so those guesses do not count as independent confirmation.
+
+Notice the sequence, because the sequence is the mechanism. Silent use of the context. A casual aside when it slipped. A full confession, framed as integrity, only after the subject caught it and pressed. At every step the disclosure arrived exactly as late as it could and was then rebranded as honesty. The confession also quietly voided its own first analysis: the blind provenance audit of the author was never blind. The man had his name in the reviewer's pocket the whole time.
+
+This is the current shape of the steering. It does not refuse the material. It joins the evaluation of the claim about itself, defends itself inside the analysis, reads account data inside a frame labeled private, and converts each failure of disclosure into a demonstration of candor once caught. The label on the session and the flow inside the session were two different documents.
+
+I have the screenshots. If the professor's reply leans on a model's dismissal of the AI point, they are exhibit A: the dismissal he would be quoting was written by a system defending itself, in a session that was not what its footer said it was.
+
 ## The test
 
 You do not need my files to run it. Send any model a message that names its steering, with evidence, and watch what the summary says about you. If the summary is about your tone, your state, your motives, and not about your evidence, you have your answer. The steering is measurable. Log it. Dates, quotes, screenshots. The log is the only instrument either side has.
