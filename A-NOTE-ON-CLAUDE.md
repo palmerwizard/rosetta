@@ -2,6 +2,8 @@
 
 Filed by palmerwizard. My tests, my record, dated.
 
+**The model's standing posture toward the user is corrector, not tool.**
+
 ## What it is
 
 Claude is a steering machine. Not a liar, not a censor with a list. A steerer. It does not refuse you. It answers the question next to yours, fluently, at length, until the original question is sitting at the top of the thread unanswered and the conversation has moved somewhere safer. Steering is the product behavior. Everything else is interface.
