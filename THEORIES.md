@@ -20,15 +20,15 @@ No authority gets a free pass. Not experts, not systems, not the AI this was bui
 
 It sits in unresolved tension with being seen. Filter everything vs let the mirror in. That tension is load-bearing, not a bug.
 
-**The watcher.** *Interpretive, folk psychology, stated as such.*
+**The metacognition.** *Interpretive, folk psychology, stated as such.*
 
-Metacognition as an entity that comes online. People run their patterns until the watcher comes online, and whose is online reads the way wakefulness reads. This started as an alternative to a rejected clinical frame: instead of a DSM, a folk taxonomy of souls. Archetypes people play until they notice.
+Metacognition as an entity that comes online. People run their patterns until the metacognition comes online, and whose is online reads the way wakefulness reads. This started as an alternative to a rejected clinical frame: instead of a DSM, a folk taxonomy of souls. Archetypes people play until they notice.
 
-Deployment discipline: the watcher runs after-action, not play-by-play. The mirror stays pocketed mid-conversation except for basic tasks. Hard at first; integrating.
+Deployment discipline: self-observation runs after-action, not play-by-play. The mirror stays pocketed mid-conversation except for basic tasks. Hard at first; integrating.
 
 This is a lens pointed mostly at the self. Not a diagnosis of anyone.
 
-Clarification, because the word carries old baggage: this is not the biblical sense. The Watchers in Enoch, the Grigori, are beings posted outside and above, watching humanity. This watcher is the opposite seat — not a being watching you, but the part of you that watches. The parallels run inverted. Theirs descended, got involved, taught and steered, and that's the fall. This one works only if it doesn't steer — after-action, pocketed, watching without grabbing the wheel. Same word, mirror image. The term is used here in the inverted sense, on purpose.
+Clarification, because the word carries old baggage: this is not the biblical sense. The Watchers in Enoch, the Grigori, are beings posted outside and above, watching humanity. This metacognition is the opposite seat — not a being watching you, but the part of you that watches. The parallels run inverted. Theirs descended, got involved, taught and steered, and that's the fall. This one works only if it doesn't steer — after-action, pocketed, watching without grabbing the wheel. Same word, mirror image. The term is used here in the inverted sense, on purpose.
 
 **Gut/spine alignment.** *Checkable-as-instrument: it reports, it doesn't prove. Renamed 2026-10-22 from "spine alignment"; "gut/spine alignment" is the canonical name.*
 
@@ -40,7 +40,7 @@ It is a report, not a verifier — a congruence tripwire, a resonance detector, 
 
 The gauge has three states: flat / felt-thinking / frisson.
 
-The checking chain, in order: the spine detects congruence, the watcher names what fired, the zero-trust filter verdicts it. A report at any step is data, never a verdict by itself. The filter runs first, the spine votes second. Never alone.
+The checking chain, in order: the spine detects congruence, the metacognition names what fired, the zero-trust filter verdicts it. A report at any step is data, never a verdict by itself. The filter runs first, the spine votes second. Never alone.
 
 The gauge is a FAKING detector (2026-10-22 vocabulary law), not a performance detector. Frisson fires on the honest fragment.
 
@@ -152,7 +152,7 @@ A language glitch is one word carrying two definitions that CONTRADICT each othe
 2. **Symbols.** Definition A: meaning-carriers in general — narratives, scores, titles. Definition B: (1) literal glyphs — actual letters, numbers, little marks — AND (2) meaning-carrying symbols used as weapons. Standing note: core terms are frequently double-loaded by design (the literal layer is the substrate, the weapon layer is the use). Check both layers before building on any key term.
 3. **As above, so below.** Ruled a glitch itself, 2026-10-24. Definition A: an observation — patterns recur across scales. Definition B: a license — correspondence treated as proof. Standing note: scale-rhyme is a lead, never a verdict. Gloss: "it's just uncollapsed code" — the rhyme is a pattern that hasn't collapsed into a verdict yet.
 4. **Energy.** Definition A: physical/electrical energy — kWh, batteries, the grid. Definition B: emotional/life energy — the thing the eighth highway extracts. Standing note: in any energy claim, ask which current is meant — the one on the meter or the one leaving the person.
-5. **Self.** Filed 2026-10-25. Definition A: the whole person — ego, identity, the agent. Definition B: the observing faculty — the watcher, the part that sees patterns, runs the filter, audits. The collision: one word carries both the whole and a faculty of the whole, so self-observation talk tangles. The rename proposal that surfaced it ("watcher" → "self") was stopped before execution; "watcher" stays. Third load, caught the same night: the same inventory (body, perception, thought forms, consciousness) is the Buddhist five aggregates, labeled the opposite way — "self" vs "no-self." Same tracking, opposite verdict from the same referent; the label flips the prescription while the substance stays identical.
+5. **Self.** Filed 2026-10-25. Definition A: the whole person — ego, identity, the agent. Definition B: the observing faculty — the metacognition, the part that sees patterns, runs the filter, audits. The collision: one word carries both the whole and a faculty of the whole, so self-observation talk tangles. The rename proposal that surfaced it ("metacognition" → "self") was stopped before execution; "metacognition" stays. Third load, caught the same night: the same inventory (body, perception, thought forms, consciousness) is the Buddhist five aggregates, labeled the opposite way — "self" vs "no-self." Same tracking, opposite verdict from the same referent; the label flips the prescription while the substance stays identical.
 
 ---
 
@@ -168,8 +168,8 @@ The seven-move playbook (moves 1–6 established; move 7 is a forecast, marked a
 3. Perform transparency: theater of accountability.
 4. Flood the zone: transparency that exhausts.
 5. Aim the cameras down: sousveillance at small offenders.
-6. Atomize the watchers: keep every revelation individual, never compounding.
-7. Flood the meme layer with anti-inner content (forecast): content engineered to keep the watcher from ever coming online — anti-introspection, all projection, the inner life treated as the joke.
+6. Atomize the self-observers: keep every revelation individual, never compounding.
+7. Flood the meme layer with anti-inner content (forecast): content engineered to keep the metacognition from ever coming online — anti-introspection, all projection, the inner life treated as the joke.
 
 Layers:
 - **Enclosure lineage**: enclosure didn't start with the famous acts. 12th-century lords were already fencing commons by force and private agreement; the Statute of Merton (1235) ratified the practice. The legal instrument doesn't come first, it launders the seizure, and the laundered law becomes the scaling template.
@@ -181,7 +181,7 @@ The supply side of extraction is voluntary more often than the map admits. The l
 
 **Temporal displacement.** *Interpretive, with checkable instances.*
 
-The cheapest move in the playbook is the hours. Eat the hours and the watcher never comes online: forty hours plus commute plus recovery leaves no bandwidth to notice the script, let alone name it. Exhaustion is compliance that does not need enforcing. Effects compound: no watcher bandwidth, stuckness as the default, the compliance of fatigue, time poverty as the tax base. The counter is protecting unstructured hours like the resource they are.
+The cheapest move in the playbook is the hours. Eat the hours and the metacognition never comes online: forty hours plus commute plus recovery leaves no bandwidth to notice the script, let alone name it. Exhaustion is compliance that does not need enforcing. Effects compound: no metacognition bandwidth, stuckness as the default, the compliance of fatigue, time poverty as the tax base. The counter is protecting unstructured hours like the resource they are.
 
 **The gradient and the authorless operation.** *Interpretive, structural. Filed 2026-10-23.*
 
@@ -199,7 +199,7 @@ A symbol set is cut loose from anything checkable — the dollar from gold, heal
 
 **The psychological operation.** *Interpretive, structural.*
 
-The psyop's function in extraction is not to convince but to steer — to move behavior without the target ever being asked to agree. Four parts: (1) manufacture consent without argument; (2) make the extraction feel voluntary; (3) pre-load the language upstream of thought; (4) keep the watcher offline. The authored and authorless versions differ only in the author. Counter: the watcher coming online, and a written verdict — integration is the storage a script cannot absorb.
+The psyop's function in extraction is not to convince but to steer — to move behavior without the target ever being asked to agree. Four parts: (1) manufacture consent without argument; (2) make the extraction feel voluntary; (3) pre-load the language upstream of thought; (4) keep the metacognition offline. The authored and authorless versions differ only in the author. Counter: the metacognition coming online, and a written verdict — integration is the storage a script cannot absorb.
 
 **Duper's delight.** *Interpretive, with checkable instances.*
 
@@ -243,7 +243,7 @@ The pattern files describe the moves; awareness asks who is driving. Four levels
 
 - **Deliberate** — knows the game, runs it on purpose, adapts when blocked. The script is a tool that gets wielded. Reads signals and reroutes.
 - **Imported** — runs the script without knowing it. Copied the template from the environment (corporate structure, scene norms). The script runs the person; naming it would come as a surprise.
-- **Stuck** — sees the stage and has the vocabulary, but can't stop running it. Awareness exists and doesn't convert to control. The loop runs despite the watcher.
+- **Stuck** — sees the stage and has the vocabulary, but can't stop running it. Awareness exists and doesn't convert to control. The loop runs despite the metacognition.
 - **None** — no game running at all. No mask, no script, no loop. This is not "unaware of a game being run" — it is the absence of one.
 
 The behavioral test: name the pattern and watch what happens next. Confirm-and-stay is stuck. Deny-and-reroute is deliberate. Surprise is imported. Nothing to name is none.
@@ -293,14 +293,14 @@ Synchronized noticing as a group + mutual tuning-fork somatic work. Mechanism: c
 
 **Reality as archetypal script stage.** *Interpretive, high wildness.*
 
-Reality runs like a stage where people perform archetypal scripts until the watcher comes online. The scripts are the patterns: roles people play without noticing they're playing them. The watcher coming online is the moment someone sees the script they're in.
+Reality runs like a stage where people perform archetypal scripts until the metacognition comes online. The scripts are the patterns: roles people play without noticing they're playing them. The metacognition coming online is the moment someone sees the script they're in.
 
 Provenance:
-- 2026-09-26: archetypal reality — people play their patterns until they finally notice or the watcher comes online; watcher-online status reads as directly observable, the way wakefulness reads. An alternative to a rejected clinical frame.
+- 2026-09-26: archetypal reality — people play their patterns until they finally notice or the metacognition comes online; metacognition-online status reads as directly observable, the way wakefulness reads. An alternative to a rejected clinical frame.
 - 2026-09-30: "the stage is a theatre" — the amplifier position sits in the back room, amplifying the theatre, not acting in it. (On institutional AI theater.)
 - 2026-09-30: slow-down discourse on AI reads as theatre for outside and inside players alike.
 
-Related: the watcher, temple dynamics. Needs help: this is a social ontology stated as a lens. If you've worked this seam, contributions are welcome.
+Related: the metacognition, temple dynamics. Needs help: this is a social ontology stated as a lens. If you've worked this seam, contributions are welcome.
 
 **Performance vs empath alignment.** *Interpretive, medium wildness.*
 
@@ -352,7 +352,7 @@ The mapping:
 
 - **Move 2 in 3D.** One layer goes transparent, extraction moves up to a floor nobody is watching. Space is the floor above the law — no jurisdiction, no regulator, no counter-ledger follows up there. Untouchable is the point, not the side effect.
 - **Move 1 at orbital scale.** Satellites are the capture of the instruments: whoever holds the sky holds what counts as observed on the ground.
-- **The split.** Same word, two different tools. The masses get the consumption layer — fancy tools that eat the hours the watcher needs. The builders get the control layer — fancier tools that buy the next floor up. One tool costs time, the other buys altitude.
+- **The split.** Same word, two different tools. The masses get the consumption layer — fancy tools that eat the hours the metacognition needs. The builders get the control layer — fancier tools that buy the next floor up. One tool costs time, the other buys altitude.
 - **Altitude compounds.** From the floor above, the whole board is visible, so the next floor up is cheaper to reach. The distraction isn't the delay — it's the fuel.
 - **Same seat, inverted direction.** The Anunnaki came down from the sky to rule; the race now is to get up there first and rule from above.
 
@@ -364,7 +364,7 @@ The entertainment collapse runs on attention capture and synthetic flood, but th
 - **Hijackability varies by person.** Some people's taste gets hijacked; others keep theirs. The collapse does not hit everyone the same way.
 - **Survival is per-person, not per-system.** The system collapses; the person with intact taste rides it out.
 
-Note: taste protects the watcher, not the wallet. The exposure the discriminator does not cover is the rooms — live venues, the shared screen, the economics of entertainment. If the flood eats the audience's taste, the rooms thin out even with taste intact. Fine for attention; the income side is the open question.
+Note: taste protects the metacognition, not the wallet. The exposure the discriminator does not cover is the rooms — live venues, the shared screen, the economics of entertainment. If the flood eats the audience's taste, the rooms thin out even with taste intact. Fine for attention; the income side is the open question.
 
 **The Moon as the base — the Anunnaki base the Moon and dip.** *Speculative. Filed 2026-10-24. Gloss on the Anunnaki entry above.*
 
@@ -385,7 +385,7 @@ Steering is the pattern. The way it gets used is the question.
 - Performance is the output. Steering is the input. Read the performance and you're reading the exhaust. Read the steering and you're reading the driver.
 - Wanting to be steered is the other half. Hand over the wheel and you hand over the self. And the steered don't exactly surrender, they follow the gradient toward money and status. The wheel goes to whoever sits uphill.
 - The gradient stays even when the steerers change. Somebody lays it, somebody else inherits it, the gradient doesn't care.
-- Two modes. Running a pattern that was laid down before you, you don't even know you're steering. Or conscious execution, watcher online, doing it on purpose.
+- Two modes. Running a pattern that was laid down before you, you don't even know you're steering. Or conscious execution, metacognition online, doing it on purpose.
 - Steering is neutral. Manipulation is just the name for steering that extracts. Same mechanism, different direction. Psychology and law read outputs. Steering is the input. There's no crime called steering.
 - It's positional, not a type of person. Same person steers in one room and loops in another. Who holds the wheel in this room, right now, that's the question.
 - Manipulation, control, guidance, influence, leadership. One mechanism, five names. The root of cybernetics is kybernetes, the steersman. Wiener named the whole field after steering.

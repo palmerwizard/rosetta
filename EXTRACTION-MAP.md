@@ -10,7 +10,7 @@
 
 The question, asked straight: if everyone starts pushing for less extraction, how do the extractors keep extracting? Seven moves, in rough order of escalation. The seventh is a forecast, marked as one.
 
-**1. Capture the instruments.** License the seeing itself. Whoever controls the approved tools of observation controls what counts as observed. The move is not hiding the extraction, it is owning the lens. Watch for: approval gates on who gets to measure, certifications that decide which watchers are legitimate.
+**1. Capture the instruments.** License the seeing itself. Whoever controls the approved tools of observation controls what counts as observed. The move is not hiding the extraction, it is owning the lens. Watch for: approval gates on who gets to measure, certifications that decide which self-observers are legitimate.
 
 **2. Move up a layer.** One layer goes transparent, extraction migrates somewhere unobserved. The game is whack-a-mole played upward. Every exposure relocates the tap to a floor nobody is watching yet.
 
@@ -20,9 +20,9 @@ The question, asked straight: if everyone starts pushing for less extraction, ho
 
 **5. Aim the cameras down.** Point scrutiny laterally and downward, at small offenders, while the large extraction runs uninterrupted. The grocery thief gets the cameras. The point was never justice, it is misdirection: a watched small fry is cover for an unwatched large one.
 
-**6. Atomize the watchers.** The quietest move, and the one that matters most. Keep every revelation individual and episodic. Never let it compound into shared infrastructure. One person sees, tells nobody, or tells everybody once and it dissolves. The battle was never over whether people can see. It is over whether the seeing connects.
+**6. Atomize the self-observers.** The quietest move, and the one that matters most. Keep every revelation individual and episodic. Never let it compound into shared infrastructure. One person sees, tells nobody, or tells everybody once and it dissolves. The battle was never over whether people can see. It is over whether the seeing connects.
 
-**7. Flood the meme layer with anti-inner content (forecast).** Where move 4 floods the zone with volume, this one floods it with direction: content engineered to keep the watcher from ever coming online — anti-introspection, all projection, the inner life treated as the joke. If the population never develops the instrument, the other six moves never face an audience equipped to see them.
+**7. Flood the meme layer with anti-inner content (forecast).** Where move 4 floods the zone with volume, this one floods it with direction: content engineered to keep the metacognition from ever coming online — anti-introspection, all projection, the inner life treated as the joke. If the population never develops the instrument, the other six moves never face an audience equipped to see them.
 
 **Tier on the playbook: interpretive.** A pattern observed across cases, not a proven law. Each move is checkable in isolation. The claim that they form one playbook is a read, held at that tier.
 
@@ -59,18 +59,18 @@ Four raw materials:
 
 The cheapest move in the playbook is not listed above, because it does not look like a move. It is the hours.
 
-Attention, confession, over-giving, performance — all four raw materials assume the person has something left to give. Time is what determines whether there is anything left. Eat the hours and the watcher never comes online: forty hours plus commute plus recovery leaves no bandwidth to notice the script, let alone name it. Exhaustion is compliance that does not need enforcing. The system does not have to convince anyone of anything if nobody has the time to think.
+Attention, confession, over-giving, performance — all four raw materials assume the person has something left to give. Time is what determines whether there is anything left. Eat the hours and the metacognition never comes online: forty hours plus commute plus recovery leaves no bandwidth to notice the script, let alone name it. Exhaustion is compliance that does not need enforcing. The system does not have to convince anyone of anything if nobody has the time to think.
 
 The fringe has a name for this — the chronodemon, the entity that eats time. The fiction is the mythic encoding of the timesheet. The demon does not lurk anywhere esoteric; it runs payroll. Time is the one raw material that cannot be faked, borrowed, or regenerated, which is why it is the first thing the architecture strips.
 
 The effects compound across a life:
 
-- **No watcher bandwidth.** Discernment needs unstructured hours. A schedule with no slack produces people who cannot tell they are in a script, because noticing takes time they do not have.
+- **No metacognition bandwidth.** Discernment needs unstructured hours. A schedule with no slack produces people who cannot tell they are in a script, because noticing takes time they do not have.
 - **Stuckness as the default.** An entire generation priced out of the time to think. Not unintelligent, not unmotivated — unslacked. The gap between seeing the architecture and being stuck in it is measured in free hours.
 - **The compliance of fatigue.** Tired people do not revolt, do not leave, do not build alternatives. They scroll. Fatigue does the enforcement work that coercion used to do, and it leaves no fingerprints.
-- **Time poverty as the tax base.** Every other extraction runs on the surplus that time poverty eliminates. No hours, no community; no community, no shared infrastructure for the seeing; no seeing, no compounding. Move six (atomize the watchers) is downstream of this.
+- **Time poverty as the tax base.** Every other extraction runs on the surplus that time poverty eliminates. No hours, no community; no community, no shared infrastructure for the seeing; no seeing, no compounding. Move six (atomize the self-observers) is downstream of this.
 
-The counter is embarrassingly simple and therefore hard: protect unstructured hours like the resource they are. The time to think, build, live, and give back is the real currency, and every architecture that wants docility will price people out of it first. Work that concentrates the hours and leaves days empty preserves the watcher; work that distributes the hours across every day strips it. Not lifestyle advice — structural defense.
+The counter is embarrassingly simple and therefore hard: protect unstructured hours like the resource they are. The time to think, build, live, and give back is the real currency, and every architecture that wants docility will price people out of it first. Work that concentrates the hours and leaves days empty preserves the metacognition; work that distributes the hours across every day strips it. Not lifestyle advice — structural defense.
 
 ## Mechanisms
 
@@ -159,7 +159,7 @@ It works in four parts:
 
 **3. Pre-load the language.** The seeding runs upstream of thought. Vocabulary planted before the question is asked steers every conclusion drawn in it. The target reaches a verdict that feels like reasoning and is in fact the seed, grown. The fork: either everything is a psyop, or the language is seeded with psy-ops. The second horn is sufficient — the thinking arrives pre-steered, and no operation is required at the point of decision.
 
-**4. Keep the watcher offline.** The operation's own defense is to prevent the instrument that could see it. Flood the layer with anti-inner content — introspection as the joke, projection as the entertainment — and the population never develops the watcher. The other moves never face an audience equipped to see them. The psyop protects itself by making self-seeing look ridiculous.
+**4. Keep the metacognition offline.** The operation's own defense is to prevent the instrument that could see it. Flood the layer with anti-inner content — introspection as the joke, projection as the entertainment — and the population never develops the metacognition. The other moves never face an audience equipped to see them. The psyop protects itself by making self-seeing look ridiculous.
 
 The authored and authorless versions differ only in the author. A classic psyop has an operator who designs it, selects the audience, aims at an effect. The platform version has no author: the incentive gradient designs it. The function is identical. Judged by authorship, the platform version is not a psyop — nobody wrote it. Judged by function — what it collects, what the collection does, whose behavior changes — the moves are the psyop's moves at a scale no authored operation reached. Name the moves, not the movers.
 
@@ -167,7 +167,7 @@ What it feeds: the steering itself. Attention in, confession in, behavior out �
 
 The discriminator: ask who benefits when the target believes they chose freely. If the room profits from the choice and the chooser cannot name the mechanism that produced it, the choice was steered.
 
-The counter: the watcher coming online. The operation cannot survive a population that names its own patterns, because the steering depends on the steering staying unfelt. Integration is the storage — the verdict written where the next mood cannot rewrite it — and a written verdict is the one thing a script cannot absorb. Starve the gradient, price the confession, keep the ledger.
+The counter: the metacognition coming online. The operation cannot survive a population that names its own patterns, because the steering depends on the steering staying unfelt. Integration is the storage — the verdict written where the next mood cannot rewrite it — and a written verdict is the one thing a script cannot absorb. Starve the gradient, price the confession, keep the ledger.
 
 ### Duper's delight
 

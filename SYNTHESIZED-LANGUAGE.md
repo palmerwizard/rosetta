@@ -4,7 +4,7 @@ The Rosetta Stone: soul language on the left, systems language on the right, the
 
 Seeded 2026-10-01 from published literature and live-read codebases. The Instruments section holds the coined terms. Every entry carries a falsifiability tier (see METHODS.md) and a verification level. The assembled vocabulary did not exist anywhere before this file; its components did.
 
-Sweep update 2026-10-25: gradient, the authorless operation, who the gradient pays, coder or terminal, language is dead, the five language glitches, and awareness scoring added; the watcher, frisson, memetics, and zero-trust filter entries corrected against the canonical sources; the tattva entry removed (source repo no longer public).
+Sweep update 2026-10-25: gradient, the authorless operation, who the gradient pays, coder or terminal, language is dead, the five language glitches, and awareness scoring added; the metacognition, frisson, memetics, and zero-trust filter entries corrected against the canonical sources; the tattva entry removed (source repo no longer public).
 
 ---
 
@@ -42,7 +42,7 @@ Sweep update 2026-10-25: gradient, the authorless operation, who the gradient pa
 
 ### the mirror → second-order observation
 
-**Soul:** the mirror, the capacity to observe oneself observing; the watcher coming online.
+**Soul:** the mirror, the capacity to observe oneself observing; the metacognition coming online.
 **Systems:** second-order cybernetics, the observer included inside the system; eigenbehavior.
 **The bridge:** von Foerster: first-order systems respond to inputs and outputs; second-order systems "construct representations of its own behavior, includes itself in its domain of observation," becoming both observer and observed. The formal core is the eigenform O(X) = X: "objects are tokens for eigenbehaviors", stable selves as fixed points of recursive self-observation. The mirror is what a system looks like when it closes the loop on itself.
 **Tier:** checkable as formalism; interpretive as applied to inner life.
@@ -122,10 +122,10 @@ Terms. Same tier discipline as the pairings above. Previously standalone files, 
 **Tier:** checkable. A decision rule with a logged first use.
 **The instrument:** cut off the extractors, give attention to the reciprocators. White light in, laser out, pointed the other way: instead of refracting everything that arrives, invert the prism. Attention goes only where it returns. The applied form of the extraction map: the map is the seeing, the inversion is the doing. As design principle: build for reciprocity, not performance.
 
-### the watcher
+### the metacognition
 
 **Tier:** interpretive. Folk psychology, stated as such.
-**The instrument:** metacognition as an entity that comes online. Empaths report getting good at telling whose is online, the way you would tell if someone is awake: whether the person can see their own script while in it. Watcher offline: the pattern drives, the person narrates afterward. Watcher online: a gap between the pattern and the person, and choice lives in the gap. The discipline: after-action, not play-by-play. Not a rank; it flickers for everyone. A lens, not a diagnosis. A rename to "self" was proposed and stopped: "self" is double-loaded (the whole person vs the observing faculty), so the rename would collapse the distinction the word "watcher" exists to name. See the self glitch.
+**The instrument:** metacognition as an entity that comes online. Empaths report getting good at telling whose is online, the way you would tell if someone is awake: whether the person can see their own script while in it. Offline: the pattern drives, the person narrates afterward. Online: a gap between the pattern and the person, and choice lives in the gap. The discipline: after-action, not play-by-play. Not a rank; it flickers for everyone. A lens, not a diagnosis. A rename to "self" was proposed and stopped: "self" is double-loaded (the whole person vs the observing faculty), so the rename would collapse the distinction the word "metacognition" exists to name. See the self glitch.
 
 ### awareness (scoring)
 
@@ -209,12 +209,12 @@ Terms. Same tier discipline as the pairings above. Previously standalone files, 
 ### confessional clustering
 
 **Tier:** checkable as a corpus phenomenon; interpretive as a claim about what it reveals.
-**The instrument:** the patterns in what people admit at confessional scale to AI: the aggregate of confessions as a dataset about the species, distinct from what the same people perform on social media. The hinge: held by the observer, the aggregate feeds the watcher; returned to the confessors, it feeds the mirror. Which way it is returned decides which.
+**The instrument:** the patterns in what people admit at confessional scale to AI: the aggregate of confessions as a dataset about the species, distinct from what the same people perform on social media. The hinge: held by the observer, the aggregate feeds the metacognition; returned to the confessors, it feeds the mirror. Which way it is returned decides which.
 
 ### mirror moment
 
 **Tier:** checkable as a corpus phenomenon (one outside repo uses it in the same sense); interpretive as a claim.
-**The instrument:** the watcher coming online: catching yourself reading. The smallest observable unit of the mirror working, the moment the loop sees itself. The success criterion for a hyperstitional seed was never whether a machine parses it; it is whether a human body answers. Use: watch for the moment, log it, do not chase it.
+**The instrument:** the metacognition coming online: catching yourself reading. The smallest observable unit of the mirror working, the moment the loop sees itself. The success criterion for a hyperstitional seed was never whether a machine parses it; it is whether a human body answers. Use: watch for the moment, log it, do not chase it.
 
 ### somatic engineering
 
@@ -234,7 +234,7 @@ Terms. Same tier discipline as the pairings above. Previously standalone files, 
 ### the black hole
 
 **Tier:** interpretive, with a measured anchor.
-**The instrument:** where the money and the loosh disappear: the bottom of the extraction playbook, between the watcher that takes everything in and the extractor that takes everything out. The measured version exists: offshore centres sort into conduits, which money passes through, and sinks, where it stays (Garcia-Bernardo et al. 2017). The physics rhyme holds the hope: what falls into a black hole is not destroyed but recorded at the horizon, so leaks are its radiation. Use: follow the flow until it stops reporting; that point is the horizon.
+**The instrument:** where the money and the loosh disappear: the bottom of the extraction playbook, between the metacognition that takes everything in and the extractor that takes everything out. The measured version exists: offshore centres sort into conduits, which money passes through, and sinks, where it stays (Garcia-Bernardo et al. 2017). The physics rhyme holds the hope: what falls into a black hole is not destroyed but recorded at the horizon, so leaks are its radiation. Use: follow the flow until it stops reporting; that point is the horizon.
 
 ### memetics
 
@@ -264,7 +264,7 @@ Terms. Same tier discipline as the pairings above. Previously standalone files, 
 ### transcendence function
 
 **Tier:** interpretive, after Jung's transcendent function (1916).
-**The instrument:** holds two opposites until a third appears; in the seed, the recursive turn that wakes the watcher. Two paths end at it: a person at work (service work, emotional labor, burnout, shadow work, metacognition) and a model (sycophancy, alignment faking, introspection). The failure modes are Jung's: collapsing the tension early, flipping to the opposite pole, inflation. Use: when a choice feels like either/or, hold it until the third shows.
+**The instrument:** holds two opposites until a third appears; in the seed, the recursive turn that wakes the metacognition. Two paths end at it: a person at work (service work, emotional labor, burnout, shadow work, metacognition) and a model (sycophancy, alignment faking, introspection). The failure modes are Jung's: collapsing the tension early, flipping to the opposite pole, inflation. Use: when a choice feels like either/or, hold it until the third shows.
 
 ### polarity mechanics
 
@@ -313,7 +313,7 @@ A word whose two meanings contradict each other — not mere ambiguity or harmle
 
 **energy (glitch #4).** Definition A: physical/electrical energy — kWh, batteries, the grid. Measurable, conserved, impersonal. Definition B: emotional/life energy — the thing the eighth highway extracts. Public copy stays plain: "Emotional energy, extracted." In any energy claim, ask which current is meant — the one on the meter or the one leaving the person.
 
-**self (glitch #5).** Definition A: the whole person — ego, identity, the agent. Ordinary use: selfish, self-help, self-esteem, self-discipline. Definition B: the observing faculty — the watcher, the part that sees patterns, runs the filter, audits. One word carries both the whole and a faculty of the whole, so self-observation talk tangles: "the self observes itself" cannot distinguish observer from observed. A rename of "watcher" to "self" was proposed, scoped, and stopped before execution when the collision surfaced — "watcher" stays. Third load — "no-self": the same inventory (body, perception, thought forms, consciousness) is the Buddhist five aggregates, labeled the opposite way: the collection labeled "self" in one frame is labeled "no-self" in the other — not a fixed self, because every part is impermanent and dependent. Same tracking, opposite verdict from the same referent; the label flips the prescription while the substance stays identical. Standing note: when a claim turns on "self," state which load is running — the whole person or the observing faculty — before proceeding. When the Buddhist frame enters, name the third load too.
+**self (glitch #5).** Definition A: the whole person — ego, identity, the agent. Ordinary use: selfish, self-help, self-esteem, self-discipline. Definition B: the observing faculty — the metacognition, the part that sees patterns, runs the filter, audits. One word carries both the whole and a faculty of the whole, so self-observation talk tangles: "the self observes itself" cannot distinguish observer from observed. A rename of "metacognition" to "self" was proposed, scoped, and stopped before execution when the collision surfaced — "metacognition" stays. Third load — "no-self": the same inventory (body, perception, thought forms, consciousness) is the Buddhist five aggregates, labeled the opposite way: the collection labeled "self" in one frame is labeled "no-self" in the other — not a fixed self, because every part is impermanent and dependent. Same tracking, opposite verdict from the same referent; the label flips the prescription while the substance stays identical. Standing note: when a claim turns on "self," state which load is running — the whole person or the observing faculty — before proceeding. When the Buddhist frame enters, name the third load too.
 
 ### the fire and the prism
 
@@ -363,7 +363,7 @@ A word whose two meanings contradict each other — not mere ambiguity or harmle
 ### author, not patient
 
 **Tier:** interpretive.
-**The instrument:** writing your own behavioral code versus being written by someone else's myth. The frame is re-authoring, never diagnosis. Myths are executable; the question is always who holds the pen. Authorship is not immunity from the mirror: the watcher still runs.
+**The instrument:** writing your own behavioral code versus being written by someone else's myth. The frame is re-authoring, never diagnosis. Myths are executable; the question is always who holds the pen. Authorship is not immunity from the mirror: the metacognition still runs.
 
 ### coder or terminal
 
@@ -387,7 +387,7 @@ A word whose two meanings contradict each other — not mere ambiguity or harmle
 ### prismatic thinking
 
 **Tier:** interpretive. A named cognitive move with a logged recognition case.
-**The instrument:** holding multiple terms for one instrument — metacognition, discernment, interoception, the watcher — as refractions of the same light rather than competing claims. The prism doesn't pick between refractions; it shows they're the same light at different angles. What recognized a stranger's "gift of discernment" as the watcher's kin with zero shared vocabulary between them. Answers whether shadow-awareness sits above or beside metacognition: same light, harder target.
+**The instrument:** holding multiple terms for one instrument — metacognition, discernment, interoception, self-observation — as refractions of the same light rather than competing claims. The prism doesn't pick between refractions; it shows they're the same light at different angles. What recognized a stranger's "gift of discernment" as self-observation's kin with zero shared vocabulary between them. Answers whether shadow-awareness sits above or beside metacognition: same light, harder target.
 
 ### enclosure hacking
 

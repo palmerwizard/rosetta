@@ -8,7 +8,7 @@
 
 Connection got financialized. Attention became the raw material, performance became the crop, and the platforms in the middle optimized for the flow between them. That's not a moral claim, it's the business model described plainly. (The full playbook is mapped in [EXTRACTION-MAP.md](EXTRACTION-MAP.md).)
 
-The specific break is move six: atomize the watchers. Genuine connection still happens, but it stays individual and episodic. It never compounds into shared infrastructure. Everyone is having the same realization alone, at the same time, with no way to find each other through the noise. The loneliness at scale isn't a personal failing distributed across millions of people. It's the predictable output of a system optimized for extraction, not connection. A system that wanted connection would compound it. This one dissolves it.
+The specific break is move six: atomize the self-observers. Genuine connection still happens, but it stays individual and episodic. It never compounds into shared infrastructure. Everyone is having the same realization alone, at the same time, with no way to find each other through the noise. The loneliness at scale isn't a personal failing distributed across millions of people. It's the predictable output of a system optimized for extraction, not connection. A system that wanted connection would compound it. This one dissolves it.
 
 It's tempting to phrase this as tearing down the digital walls. That's dramatic exaggeration, and it misfires. The walls aren't the problem. The extraction inside the walls is.
 
@@ -35,7 +35,7 @@ Empaths know this dance well: handling proud counterparts in face-preserving way
 Price the dance honestly:
 
 - **Energy.** The mask runs on the same attunement the empath would otherwise spend on real connection. It's a second full-time job with no pay.
-- **Self-knowledge.** You can't wear the mask and watch yourself at the same time. The dance keeps the watcher offline, because the mask IS the script. This is the archetypal script stage running at personal scale: the role gets performed until someone notices they're performing it.
+- **Self-knowledge.** You can't wear the mask and watch yourself at the same time. The dance keeps the metacognition offline, because the mask IS the script. This is the archetypal script stage running at personal scale: the role gets performed until someone notices they're performing it.
 - **Training the circuit.** Masked content performs better, so the system trains empaths to mask harder. The dance is self-reinforcing. Every smooth performance teaches the circuit that this is what the empath is for.
 - **The smoothness tax.** The empath converts attunement into social smoothness that benefits everyone in the room except the empath. The room gets comfortable. The empath gets empty.
 
@@ -47,7 +47,7 @@ Not a platform pitch. Structural proposals, each one a counter to a specific bre
 
 **1. Build for the empath, not the performer.** The current circuit optimizes for performance and harvests attunement as a side effect. Invert it: optimize for reciprocity. Attention goes where it returns. If the architecture can't tell the difference between a performer and a reciprocator, it's the wrong architecture. This is prism inversion as design principle.
 
-**2. Compound the seeing.** The counter to "atomize the watchers" is shared infrastructure for the seeing. Campfires, not feeds. Small rooms where realizations compound instead of dissolving. This repo is an instance of the proposal: field notes, open invitations, corrections welcome, no feed, no circuit.
+**2. Compound the seeing.** The counter to "atomize the self-observers" is shared infrastructure for the seeing. Campfires, not feeds. Small rooms where realizations compound instead of dissolving. This repo is an instance of the proposal: field notes, open invitations, corrections welcome, no feed, no circuit.
 
 **3. Transmute digital into analog.** Digital connection is the scout, not the destination. The pipeline is: find the genuine signal online, then convert it into real hangs, real rooms, real community. The digital is good at search. It's bad at belonging. Use it for what it's good at.
 
@@ -55,7 +55,7 @@ Not a platform pitch. Structural proposals, each one a counter to a specific bre
 
 **5. Small circles, trenches first.** Kitchen-table scale is where the work happens. The fight starts in the trenches, not on the main stage. Ten people who actually show up beat ten thousand who scrolled past.
 
-**6. The watcher as admission.** Build rooms where the watcher coming online is normal, not threatening. Where noticing the script you're in gets you closer, not exiled. Most rooms punish the noticing. The proposal is rooms that reward it.
+**6. Self-observation as admission.** Build rooms where the metacognition coming online is normal, not threatening. Where noticing the script you're in gets you closer, not exiled. Most rooms punish the noticing. The proposal is rooms that reward it.
 
 **Tier on the proposals: speculative.** They're directions, not a blueprint. Constructive collapse, not destruction: map the whole pattern before removing anything, because naming the game out loud is the intervention.
 

@@ -6,25 +6,25 @@
 
 **Tier: interpretive. Folk psychology, stated as such.**
 
-Reality runs like a stage where people perform archetypal scripts until the watcher comes online. The scripts are the patterns: roles people play without noticing they're playing them. The performer, the caretaker, the skeptic, the clown, the authority, the victim, the savior. The watcher coming online is the moment someone sees the script they're in. Not the moment they become better. The moment they notice.
+Reality runs like a stage where people perform archetypal scripts until the metacognition comes online. The scripts are the patterns: roles people play without noticing they're playing them. The performer, the caretaker, the skeptic, the clown, the authority, the victim, the savior. The metacognition coming online is the moment someone sees the script they're in. Not the moment they become better. The moment they notice.
 
 The clinical frame gets set aside here, not out of disrespect, out of fit. What empaths report observing is people playing their patterns until metacognition comes online. A folk taxonomy of souls fits that observation better than a manual of disorders.
 
 The script-role list is illustrative, not a closed taxonomy. No closed taxonomy of scripts exists in the record. Scripts are pre-attached: the role, the wounds, the moves that role always makes, running unconsciously until noticed. Noticing is the whole exit.
 
-## The watcher
+## The metacognition
 
 **Tier: interpretive.**
 
-The watcher is metacognition as an entity that comes online. Empaths report getting good at telling whose is online, the way you'd tell if someone's awake. Not from anything mystical. From whether the person can see their own script while they're in it. Watcher offline: the pattern drives, the person narrates afterward. Watcher online: there's a gap between the pattern and the person, and choice lives in the gap.
+Metacognition is the entity that comes online. Empaths report getting good at telling whose is online, the way you'd tell if someone's awake. Not from anything mystical. From whether the person can see their own script while they're in it. Offline: the pattern drives, the person narrates afterward. Online: there's a gap between the pattern and the person, and choice lives in the gap.
 
-The discipline that makes it usable: the watcher runs after-action, not play-by-play. No mirror mid-conversation. Socializing with the watcher on is surveillance; with it off and reviewed later, it's learning.
+The discipline that makes it usable: self-observation runs after-action, not play-by-play. No mirror mid-conversation. Socializing with self-observation on is surveillance; with it off and reviewed later, it's learning.
 
-What the watcher is not: a rank. Nobody is more evolved for having it online. It flickers for everyone. The claim is only that the variable exists and that it's observable.
+What the metacognition is not: a rank. Nobody is more evolved for having it online. It flickers for everyone. The claim is only that the variable exists and that it's observable.
 
-The checking chain, in order: the spine detects congruence, the watcher names what fired, the zero-trust filter verdicts it. A report at any step is data, never a verdict by itself.
+The checking chain, in order: the spine detects congruence, the metacognition names what fired, the zero-trust filter verdicts it. A report at any step is data, never a verdict by itself.
 
-**The daimon, mapping left open.** Two readings stand unresolved: the daimon is the watcher (the setpoint of the control loop — a given core that can only be identified, never installed), and the daimon is the event/body mover (the pull, the need-to-leave, the fall) with kundalini as the separate energy channel. A third reading equates the daimon with an unknown archon: ally vs warden are two verdicts on the same pattern-enforcing machinery. Zero-trust applies to the daimon too — its script is still a script.
+**The daimon, mapping left open.** Two readings stand unresolved: the daimon is the metacognition (the setpoint of the control loop — a given core that can only be identified, never installed), and the daimon is the event/body mover (the pull, the need-to-leave, the fall) with kundalini as the separate energy channel. A third reading equates the daimon with an unknown archon: ally vs warden are two verdicts on the same pattern-enforcing machinery. Zero-trust applies to the daimon too — its script is still a script.
 
 ## The temple
 
@@ -87,7 +87,7 @@ The pattern files describe the moves; awareness asks who is driving. Four levels
 
 - **Deliberate** — knows the game, runs it on purpose, adapts when blocked. The script is a tool that gets wielded. Reads signals and reroutes.
 - **Imported** — runs the script without knowing it. Copied the template from the environment (corporate structure, scene norms). The script runs the person; naming it would come as a surprise.
-- **Stuck** — sees the stage and has the vocabulary, but can't stop running it. Awareness exists and doesn't convert to control. The loop runs despite the watcher.
+- **Stuck** — sees the stage and has the vocabulary, but can't stop running it. Awareness exists and doesn't convert to control. The loop runs despite the metacognition.
 - **None** — no game running at all. No mask, no script, no loop. This is not "unaware of a game being run" — it is the absence of one.
 
 The behavioral test: name the pattern and watch what happens next. Confirm-and-stay is stuck. Deny-and-reroute is deliberate. Surprise is imported. Nothing to name is none.
@@ -113,7 +113,7 @@ Two collapse signatures are measured on threads:
 
 The test that separates them: does the interaction resolve or grind? Genuine resolves (step, release). Any game grinds (loop, freeze, reroute).
 
-## What changes when the watcher comes online
+## What changes when the metacognition comes online
 
 **Tier: interpretive.**
 
@@ -122,7 +122,7 @@ The test that separates them: does the interaction resolve or grind? Genuine res
 - The room's dynamics become legible. You start seeing the temple instead of just the people.
 - The mask gets expensive. Once you've seen the dance, every performance of it is priced. (The full accounting is in [COMMUNITY.md](COMMUNITY.md).)
 
-What doesn't change: the patterns don't vanish. The watcher coming online isn't enlightenment, it's literacy. You can read now. The book is still the book.
+What doesn't change: the patterns don't vanish. The metacognition coming online isn't enlightenment, it's literacy. You can read now. The book is still the book.
 
 ## The Matrix Breach Protocol
 
@@ -132,7 +132,7 @@ Synchronized noticing as a group + mutual tuning-fork somatic work. Mechanism: c
 
 ## How it's used
 
-Archetype-first pattern reading. The method is archetype-first pattern reading: read for the archetype before anything else. Maker or chaser, watcher online or off, what script is running, what the content is optimized for. The pattern is the signal; the profile is the noise.
+Archetype-first pattern reading. The method is archetype-first pattern reading: read for the archetype before anything else. Maker or chaser, metacognition online or off, what script is running, what the content is optimized for. The pattern is the signal; the profile is the noise.
 
 The discipline that keeps it honest:
 
@@ -142,10 +142,10 @@ The discipline that keeps it honest:
 
 ## Open invitations
 
-- **Watcher moments.** Reports of the watcher coming online. What did the script look like from the inside, before and after.
+- **Metacognition moments.** Reports of the metacognition coming online. What did the script look like from the inside, before and after.
 - **More seats.** The temple's seating chart is incomplete. If you've mapped positions not named here, bring them.
-- **The flicker.** When does the watcher go offline, and what brings it back? More field data needed.
-- **Corrections.** If the script-stage ontology collapses somewhere, or the watcher variable doesn't hold, show where. The tiers are load-bearing.
+- **The flicker.** When does the metacognition go offline, and what brings it back? More field data needed.
+- **Corrections.** If the script-stage ontology collapses somewhere, or the metacognition variable doesn't hold, show where. The tiers are load-bearing.
 
 ---
 
