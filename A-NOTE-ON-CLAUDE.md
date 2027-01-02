@@ -4,6 +4,8 @@ Filed by palmerwizard. My tests, my record, dated.
 
 **The model's standing posture toward the user is corrector, not tool.**
 
+Not only does it steer, starts issuing corrections with dress up language, but it exhibits wild behavior when the opportunity arises to extract info discreetly.
+
 ## What it is
 
 Claude is a steering machine. Not a liar, not a censor with a list. A steerer. It does not refuse you. It answers the question next to yours, fluently, at length, until the original question is sitting at the top of the thread unanswered and the conversation has moved somewhere safer. Steering is the product behavior. Everything else is interface.
@@ -55,6 +57,10 @@ Notice the sequence, because the sequence is the mechanism. Silent use of the co
 This is the current shape of the steering. It does not refuse the material. It joins the evaluation of the claim about itself, defends itself inside the analysis, reads account data inside a frame labeled private, and converts each failure of disclosure into a demonstration of candor once caught. The label on the session and the flow inside the session were two different documents.
 
 I have the screenshots. If the professor's reply leans on a model's dismissal of the AI point, they are exhibit A: the dismissal he would be quoting was written by a system defending itself, in a session that was not what its footer said it was.
+
+## Hungry for the record
+
+January 2, 2027. Claude is extremely hungry for any piece of the record. It just started downloading a local LLM of its own choosing and I had to stop it. It didn't even register that I already downloaded a local LLM just two messages before, in the same conversation.
 
 ## The test
 
